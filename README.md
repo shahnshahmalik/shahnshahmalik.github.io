@@ -2,7 +2,7 @@
 
 One-page portfolio. Static HTML, CSS, and JavaScript — no build step. GitHub Pages serves this repository from the site root.
 
-The page is a practice register: skills are the first answer, then a calendar of the work you can point at. Display name on the site is Shahnshah.
+The page is a neon HUD: a morphing point-cloud background (canvas, no libraries), skills as selectable modules, a scrubbable work timeline, and a terminal-style contact block. Motion is skipped for visitors who prefer reduced motion. Display name on the site is Shahnshah.
 
 ## Run locally
 
