@@ -5,12 +5,13 @@
   var reduceQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
   var wideQuery = window.matchMedia("(min-width: 1040px)");
   var fineQuery = window.matchMedia("(hover: hover) and (pointer: fine)");
-  var SPAN = 104;
+  var SPAN = 116;
   var CHAPTERS = [
-    { name: "Estater", start: 0, end: 27 },
-    { name: "Prospecta", start: 32, end: 55 },
-    { name: "Appcarry", start: 27, end: 80 },
-    { name: "Upwork", start: 55, end: 104 }
+    { name: "Irexx", start: 0, end: 11 },
+    { name: "Estater", start: 12, end: 39 },
+    { name: "Prospecta", start: 44, end: 67 },
+    { name: "Appcarry", start: 39, end: 92 },
+    { name: "Upwork", start: 67, end: 116 }
   ];
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   var ADDRESS = "shahenshah.malik@hotmail.com";
@@ -43,7 +44,7 @@
   }
 
   function dateFromIndex(index) {
-    var abs = 2018 * 12 + 1 + index;
+    var abs = 2017 * 12 + 1 + index;
     return { year: Math.floor(abs / 12), month: abs % 12 };
   }
 
