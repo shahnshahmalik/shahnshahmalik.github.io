@@ -1,14 +1,13 @@
 # Shahnshah
 
-One-page portfolio. Static HTML, CSS, and JavaScript — GitHub Pages serves this repository from the site root. No build step.
+One-page portfolio: three projects told as the problem, the decision and the result, with a working demo at the top. Static HTML, CSS and JavaScript. GitHub Pages serves this repository from the site root, with no build step.
 
-This version is a scroll-led story: the practice first, then the journey from Irexx to Upwork, then what the work is for. Smooth scrolling and pinned sequences run on a fine pointer, a wide viewport, and when the visitor has not asked for reduced motion. Smaller screens and reduced-motion preferences get the same content in a direct editorial layout.
-
-Display name on the site is Shahnshah. Location on the site is New Delhi, India.
+- `index.html`: all of the text
+- `index.css`: styles, with light and dark themes
+- `index.js`: the OLED screen demo and the copy button
+- `oled-font.js`: 1-bit glyphs for the demo, generated from DejaVu Sans Mono
 
 ## Run locally
-
-From the repository root:
 
 ```bash
 python3 -m http.server 4173
@@ -16,12 +15,4 @@ python3 -m http.server 4173
 
 Open [http://localhost:4173](http://localhost:4173).
 
-Any static server works the same way. Paths are relative, so the site does not need to be mounted at `/`.
-
-Resume file: [public/Shahnshah-Resume-2026.pdf](public/Shahnshah-Resume-2026.pdf).
-
-## Deploy
-
-On a user GitHub Pages site, the default branch root is the site. There is no install and no build. `.nojekyll` keeps Pages from running Jekyll on these files.
-
-Scroll libraries (GSAP ScrollTrigger and Lenis) load from a CDN in the browser. The page stays readable if they do not load.
+Résumé file: [public/Shahnshah-Resume-2026.pdf](public/Shahnshah-Resume-2026.pdf).

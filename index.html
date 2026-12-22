@@ -2,39 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Shahnshah — Front-end engineer</title>
-  <meta name="description" content="Shahnshah is a front-end engineer in New Delhi. For more than nine years he has built Angular applications, from a design file through to dashboards, floor plans, and interfaces that use AI.">
+  <title>Shahnshah, front-end engineer</title>
+  <meta name="claude:search" content="Portfolio of Shahnshah, a front-end engineer in New Delhi. Three projects are told as problem, decision and result, and a working OLED screen editor at the top can be dragged and edited. Yellow and blue, large type. Also a résumé site or developer homepage.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shahnshah is a front-end engineer in New Delhi with more than nine years of Angular. Three projects, told as the problem, the decision and the result.">
   <meta name="author" content="Shahnshah">
-  <meta name="theme-color" content="#0c0f0d">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffd21f">
   <link rel="canonical" href="https://shahnshahmalik.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Shahnshah">
-  <meta property="og:title" content="Shahnshah — Front-end engineer">
-  <meta property="og:description" content="Front-end engineer in New Delhi. Nine years of Angular applications: design files, dashboards, floor plans, and AI interfaces.">
+  <meta property="og:title" content="Shahnshah, front-end engineer">
+  <meta property="og:description" content="Three projects, told as the problem, the decision and the result. One of them runs in the page.">
   <meta property="og:url" content="https://shahnshahmalik.github.io/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Shahnshah — Front-end engineer">
-  <meta name="twitter:description" content="Front-end engineer in New Delhi. Nine years of Angular applications: design files, dashboards, floor plans, and AI interfaces.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css">
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="index.css">
-  <script>
-    (function () {
-      var root = document.documentElement;
-      root.classList.add("js");
-      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      var wide = window.matchMedia("(min-width: 1040px)").matches;
-      var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-      if (!reduce && wide && fine) root.classList.add("motion");
-      else if (!reduce) root.classList.add("soft");
-    })();
-  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,11 +29,7 @@
     "jobTitle": "Front-end engineer",
     "email": "mailto:shahenshah.malik@hotmail.com",
     "url": "https://shahnshahmalik.github.io/",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "New Delhi",
-      "addressCountry": "IN"
-    },
+    "address": { "@type": "PostalAddress", "addressLocality": "New Delhi", "addressCountry": "IN" },
     "sameAs": [
       "https://github.com/shahnshahmalik",
       "https://www.linkedin.com/in/shahnshahmalik/",
@@ -58,383 +40,176 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="cursor" aria-hidden="true"></div>
 
-  <header class="nav" id="nav">
-    <div class="progress" aria-hidden="true"><span data-progress></span></div>
-    <a class="brand" href="#top">Shahnshah</a>
-    <nav class="nav-links" id="nav-panel" aria-label="Primary">
-      <a href="#practice">Practice</a>
-      <a href="#journey">Journey</a>
-      <a href="#craft">Craft</a>
+  <header class="band yellow">
+    <nav aria-label="Primary">
+      <a class="name" href="#top">Shahnshah</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
-    <div class="nav-actions">
-      <a class="btn btn-nav" href="public/Shahnshah-Resume-2026.pdf" download>Resume</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
-        <span class="nav-toggle-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Menu</span>
-      </button>
-    </div>
   </header>
 
   <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-parallax">
-        <p class="kicker hero-rise">Front-end engineer · 9+ years · New Delhi, India</p>
-        <h1 id="hero-title" class="hero-rise" data-fit>Shahnshah</h1>
-        <p class="hero-discipline hero-rise" data-fit>Developer</p>
+    <section class="band yellow hero" id="top">
+      <div class="intro">
+        <h1>I build dashboards, editors and AI tools for the browser.</h1>
+        <p>I’m Shahnshah, a front-end engineer in New Delhi. I’ve worked in Angular for more than nine years, and I take contracts directly.</p>
+        <p class="actions">
+          <a class="btn" href="#work">See three projects</a>
+          <a class="btn line" href="public/Shahnshah-Resume-2026.pdf">Résumé (PDF)</a>
+        </p>
       </div>
-      <div class="hero-bottom">
-        <div class="hero-lede-wrap hero-rise" data-email-group>
-          <p class="lede">For more than nine years I have built Angular applications. Hand me a Figma file, a Photoshop file, a screenshot, or another design, and I will build the working product.</p>
-          <div class="hero-actions">
-            <a class="btn" href="public/Shahnshah-Resume-2026.pdf" download>Download resume</a>
-            <a class="btn btn-ghost" href="mailto:shahenshah.malik@hotmail.com" data-email="shahenshah.malik@hotmail.com">Email</a>
+
+      <div class="demo" role="group" aria-label="Live demo: OLED screen editor">
+        <div class="board">
+          <div class="pins" aria-hidden="true"><i>GND</i><i>VCC</i><i>SCL</i><i>SDA</i></div>
+          <div class="glass">
+            <canvas id="oled" width="128" height="64" tabindex="0" role="application" aria-label="128 by 64 pixel screen. Press N or P to pick an item, arrow keys to move it, Delete to remove it."></canvas>
           </div>
-          <p class="email-note" data-email-status role="status" aria-live="polite"></p>
         </div>
-        <a class="scroll-cue hero-rise" href="#thesis">
-          <span>Scroll</span>
-          <i aria-hidden="true"></i>
-        </a>
+        <div class="tools">
+          <button type="button" data-add="text">Add text</button>
+          <button type="button" data-add="progressbar">Bar</button>
+          <button type="button" data-add="circle">Circle</button>
+          <button type="button" data-add="rectangle">Box</button>
+          <button type="button" id="undo">Undo</button>
+          <button type="button" id="reset">Reset</button>
+        </div>
+        <div class="edit">
+          <label for="value" id="value-label">Text</label>
+          <input id="value" type="text" maxlength="21" autocomplete="off">
+          <button type="button" id="delete">Delete</button>
+        </div>
+        <p class="hint" id="hint" role="status">Drag anything on the screen. The clock is your local time.</p>
       </div>
     </section>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <div class="marquee-group">
-          <span>9+ years</span>
-          <span>Angular v2–v22</span>
-          <span>TypeScript</span>
-          <span>RxJS</span>
-          <span>Angular signals</span>
-          <span>Figma and Photoshop files</span>
-          <span>Dashboards</span>
-          <span>Floor plans</span>
-          <span>AI interfaces</span>
-          <span>Local models (Ollama)</span>
-          <span>Jasmine, Karma, Jest</span>
-          <span>Cypress</span>
-          <span>Independent contractor</span>
-          <span>New Delhi, India</span>
+    <div id="work">
+      <article class="band case" id="labcanvas">
+        <header>
+          <h2>LabCanvas</h2>
+          <p class="sum">A self-hosted dashboard you change by asking for it.</p>
+          <p class="meta">Open source, MIT. Preact, FastAPI, SQLite, Docker.</p>
+        </header>
+        <img src="images/labcanvas.webp" width="1600" height="1111" alt="LabCanvas dashboard with service links, crypto prices, a clock, processor and memory use, weather and notes">
+        <div class="story">
+          <section>
+            <h3>Problem</h3>
+            <p>If an assistant can write a widget for you, your dashboard is running code nobody has reviewed. That page also sits next to your server stats and your API keys.</p>
+          </section>
+          <section>
+            <h3>Decision</h3>
+            <p>Treat every widget as untrusted. Each one runs in a sandboxed frame with no network of its own, and asks a server-side proxy for anything it needs. The assistant can build a widget but can’t approve its access. Only you can.</p>
+          </section>
+          <section>
+            <h3>Result</h3>
+            <p>One container that runs on a Raspberry Pi, with 14 built-in widgets, 4 themes, and a choice of Anthropic, OpenAI or a local Ollama model. It has no login yet, so it belongs on a home network or behind an authenticating proxy.</p>
+          </section>
         </div>
-        <div class="marquee-group">
-          <span>9+ years</span>
-          <span>Angular v2–v22</span>
-          <span>TypeScript</span>
-          <span>RxJS</span>
-          <span>Angular signals</span>
-          <span>Figma and Photoshop files</span>
-          <span>Dashboards</span>
-          <span>Floor plans</span>
-          <span>AI interfaces</span>
-          <span>Local models (Ollama)</span>
-          <span>Jasmine, Karma, Jest</span>
-          <span>Cypress</span>
-          <span>Independent contractor</span>
-          <span>New Delhi, India</span>
+        <div class="flow">
+          <h3>What happens when a widget wants data</h3>
+          <ol>
+            <li><b>Widget</b>Asks for a URL. It can’t reach the network itself.</li>
+            <li><b>Dashboard</b>Identifies which widget is asking.</li>
+            <li class="gate"><b>Proxy</b>Checks the host against what you approved, and adds the API key.</li>
+            <li><b>Website</b>Answers. The key is stripped from the reply before the widget sees it.</li>
+          </ol>
         </div>
-      </div>
+        <p class="links"><a href="https://github.com/shahnshahmalik/labcanvas">Code on GitHub</a> <a href="https://github.com/shahnshahmalik/labcanvas/blob/main/WIDGETS.md#security-model">Security model and its known limits</a></p>
+      </article>
+
+      <article class="band blue case" id="oled-designer">
+        <header>
+          <h2>OLED Screen Designer</h2>
+          <p class="sum">A drag-and-drop editor for the tiny screens on a Raspberry Pi.</p>
+          <p class="meta">Public code. Next.js, Konva, FastAPI, Python.</p>
+        </header>
+        <div class="split">
+          <div class="story">
+            <section>
+              <h3>Problem</h3>
+              <p>A 128 × 64 pixel display is usually laid out in code: guess a coordinate, run the script, look at the screen, guess again.</p>
+            </section>
+            <section>
+              <h3>Decision</h3>
+              <p>Describe the screen as a short list of elements in JSON, and keep drawing separate from editing. The browser edits the list. A small server on the Pi turns the same kind of list into pixels.</p>
+            </section>
+            <section>
+              <h3>Result</h3>
+              <p>You arrange a screen by hand. New readings can be sent on their own, and the Pi redraws without being sent the layout again. An emulation mode saves the picture to a file, so you can work without the hardware.</p>
+            </section>
+          </div>
+          <figure>
+            <figcaption>The screen at the top of this page, as data. <a href="#top">Move something</a> and it changes here.</figcaption>
+            <pre tabindex="0" aria-label="Screen layout as JSON"><code id="json"></code></pre>
+          </figure>
+        </div>
+        <p class="links"><a href="https://github.com/shahnshahmalik/oled-screen-designer">Code on GitHub</a> <span>The demo is a small version rebuilt for this page in plain JavaScript.</span></p>
+      </article>
+
+      <article class="band case" id="appcarry">
+        <header>
+          <h2>Appcarry</h2>
+          <p class="sum">Ad-tracking dashboards, built and upgraded over four years.</p>
+          <p class="meta">Client work, part-time, May 2020 to October 2024. Angular.</p>
+        </header>
+        <div class="versions" role="img" aria-label="Upgraded from Angular 12 to Angular 17">
+          <span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span>
+        </div>
+        <div class="story">
+          <section>
+            <h3>Problem</h3>
+            <p>People needed to filter reports on impressions, events, conversions and installs, through forms that change with the data. The product had to keep growing while its framework moved on.</p>
+          </section>
+          <section>
+            <h3>Decision</h3>
+            <p>Split the application into modules, and keep unit tests and performance work in place before adding features, so that each change had a stable base.</p>
+          </section>
+          <section>
+            <h3>Result</h3>
+            <p>The app went from Angular 12 to 17, and gained recommendations and text completion in the interface.</p>
+          </section>
+        </div>
+      </article>
     </div>
 
-    <section id="thesis" aria-labelledby="thesis-title">
-      <div class="thesis-sticky">
-        <h2 id="thesis-title">The work</h2>
-        <p class="thesis-copy" data-thesis>The job is usually the same. There is a design, and there is data that other people have to work with. I build the Angular application that joins the two: the structure, the states, and the behaviour, so the screen stays understandable.</p>
+    <section class="band ink" id="experience">
+      <h2>Experience</h2>
+      <div class="roles" id="roles">
+        <div class="role"><h3>Upwork</h3><p>Independent, long-running Angular contracts: floor plans, role-based analytics, design to product. On one, dashboards load about 40% faster after lazy loading and tighter data fetching.</p><span class="when">Sep 2022 to now</span><i style="--s:67;--e:119"></i></div>
+        <div class="role"><h3>Appcarry</h3><p>Front-end engineer, part-time. Ad-tracking dashboards.</p><span class="when">May 2020 to Oct 2024</span><i style="--s:39;--e:93"></i></div>
+        <div class="role"><h3>Prospecta Software</h3><p>Senior front-end developer. Data-governance screens for large datasets fed from SAP.</p><span class="when">Oct 2020 to Sep 2022</span><i style="--s:44;--e:68"></i></div>
+        <div class="role"><h3>Estater</h3><p>Senior front-end developer. Property-analysis tools used in Kuwait and Bahrain.</p><span class="when">Feb 2018 to May 2020</span><i style="--s:12;--e:40"></i></div>
+        <div class="role"><h3>Irexx Technologies</h3><p>Front-end web developer. Video calls and data transfer over WebRTC.</p><span class="when">Feb 2017 to Jan 2018</span><i style="--s:0;--e:12"></i></div>
       </div>
+      <dl>
+        <div><dt>Core</dt><dd>Angular 2 to 22, TypeScript, RxJS, signals, Angular Material, Sass</dd></div>
+        <div><dt>Data and drawing</dt><dd>D3, Chart.js, Highcharts, GoodData, FabricJS, GraphQL, WebSockets</dd></div>
+        <div><dt>Testing</dt><dd>Jasmine, Karma, Jest, Cypress, Storybook</dd></div>
+        <div><dt>When the product needs it</dt><dd>React, Tailwind, Express, LoopBack, Laravel, CodeIgniter</dd></div>
+      </dl>
     </section>
 
-    <section id="practice" aria-labelledby="practice-title">
-      <div class="practice-sticky">
-        <div class="practice-head">
-          <h2 id="practice-title"><span>01</span> Practice</h2>
-          <p class="practice-count" aria-hidden="true"><span data-skill-now>01</span> / 06</p>
-        </div>
-        <p class="section-lede">This is the work I am hired for, starting with Angular, which runs through every role.</p>
-        <div class="practice-layout">
-          <nav class="practice-index" aria-label="Skills">
-            <a href="#skill-angular" data-index="0" aria-current="true"><span class="idx">01</span><span class="label">Angular</span></a>
-            <a href="#skill-design" data-index="1"><span class="idx">02</span><span class="label">Design to production</span></a>
-            <a href="#skill-data" data-index="2"><span class="idx">03</span><span class="label">Showing the data</span></a>
-            <a href="#skill-ai" data-index="3"><span class="idx">04</span><span class="label">AI in the interface</span></a>
-            <a href="#skill-tests" data-index="4"><span class="idx">05</span><span class="label">Tests</span></a>
-            <a href="#skill-also" data-index="5"><span class="idx">06</span><span class="label">Also in production</span></a>
-          </nav>
-          <div class="practice-panels">
-            <article id="skill-angular" class="skill-article reveal is-active" data-index="0" aria-labelledby="skill-angular-title">
-              <p class="skill-watermark" aria-hidden="true">01</p>
-              <div class="skill-copy">
-                <p class="skill-idx">01 / 06</p>
-                <h3 id="skill-angular-title">Angular</h3>
-                <p class="skill-lead">Every product from Estater to the Upwork contracts I hold now is an Angular application. At Appcarry I upgraded the application from Angular 12 to Angular 17.</p>
-              </div>
-              <dl class="specs">
-                <div><dt>Angular</dt><dd>Versions 2 to 22</dd></div>
-                <div><dt>TypeScript</dt><dd>The language I write it in</dd></div>
-                <div><dt>RxJS</dt><dd>Streams and live updates</dd></div>
-                <div><dt>Signals</dt><dd>State in current Angular</dd></div>
-                <div><dt>Standalone components</dt><dd>Structure of current Angular apps</dd></div>
-                <div><dt>Angular Material</dt><dd>Ready-made interface components</dd></div>
-                <div><dt>SASS</dt><dd>The styling system</dd></div>
-              </dl>
-            </article>
-            <article id="skill-design" class="skill-article reveal" data-index="1" aria-labelledby="skill-design-title">
-              <p class="skill-watermark" aria-hidden="true">02</p>
-              <div class="skill-copy">
-                <p class="skill-idx">02 / 06</p>
-                <h3 id="skill-design-title">Design to production</h3>
-                <p class="skill-lead">The format of the design is not what matters. I build the Angular application the picture describes, including its structure, its states, and its behaviour.</p>
-              </div>
-              <dl class="specs">
-                <div><dt>Figma</dt><dd>A design file, turned into the app</dd></div>
-                <div><dt>PSD</dt><dd>A Photoshop file, turned into the app</dd></div>
-                <div><dt>Screenshots</dt><dd>A screenshot, turned into the app</dd></div>
-                <div><dt>Other designs</dt><dd>Any other design, turned into the app</dd></div>
-                <div><dt>Storybook</dt><dd>Components reviewed on their own</dd></div>
-                <div><dt>Design systems</dt><dd>Theming for colours, type, and components</dd></div>
-                <div><dt>Tailwind</dt><dd>Utility styles, when the project uses them</dd></div>
-              </dl>
-            </article>
-            <article id="skill-data" class="skill-article reveal" data-index="2" aria-labelledby="skill-data-title">
-              <p class="skill-watermark" aria-hidden="true">03</p>
-              <div class="skill-copy">
-                <p class="skill-idx">03 / 06</p>
-                <h3 id="skill-data-title">Showing the data</h3>
-                <p class="skill-lead">I build dashboards, and tools for drawing on a floor plan, for people who work in the data every day. The view depends on the person’s role. Charts, filters, and forms stay readable when the dataset is large.</p>
-              </div>
-              <dl class="specs">
-                <div><dt>FabricJS</dt><dd>Floor plans you can draw and edit in the browser</dd></div>
-                <div><dt>GoodData</dt><dd>Dashboards that change with a person’s role</dd></div>
-                <div><dt>D3.js</dt><dd>Charts</dd></div>
-                <div><dt>Chart.js</dt><dd>Charts</dd></div>
-                <div><dt>Highcharts</dt><dd>Charts</dd></div>
-                <div><dt>REST</dt><dd>APIs for loading data</dd></div>
-                <div><dt>GraphQL</dt><dd>APIs for loading data</dd></div>
-                <div><dt>WebSockets</dt><dd>Live updates while the page is open</dd></div>
-                <div><dt>WebRTC</dt><dd>Video calls and data transfer in the browser</dd></div>
-              </dl>
-            </article>
-            <article id="skill-ai" class="skill-article reveal" data-index="3" aria-labelledby="skill-ai-title">
-              <p class="skill-watermark" aria-hidden="true">04</p>
-              <div class="skill-copy">
-                <p class="skill-idx">04 / 06</p>
-                <h3 id="skill-ai-title">AI in the interface</h3>
-                <p class="skill-lead">I build AI into the product’s interface: chat, text that completes as you type, and recommendations. That includes models running on the user’s own machine, through Ollama. Some of this was in the Appcarry product.</p>
-              </div>
-              <dl class="specs">
-                <div><dt>Chat interfaces</dt><dd>A conversation inside the product</dd></div>
-                <div><dt>OpenAI-style APIs</dt><dd>Language-model integration</dd></div>
-                <div><dt>Ollama</dt><dd>Local models, on the user’s own machine</dd></div>
-                <div><dt>Recommendations</dt><dd>Suggestions shown in the product</dd></div>
-                <div><dt>Text completion</dt><dd>The product finishes what you type</dd></div>
-              </dl>
-            </article>
-            <article id="skill-tests" class="skill-article reveal" data-index="4" aria-labelledby="skill-tests-title">
-              <p class="skill-watermark" aria-hidden="true">05</p>
-              <div class="skill-copy">
-                <p class="skill-idx">05 / 06</p>
-                <h3 id="skill-tests-title">Tests</h3>
-                <p class="skill-lead">At Appcarry, unit tests and performance work were in place before new features went in.</p>
-              </div>
-              <dl class="specs">
-                <div><dt>Jasmine</dt><dd>Unit tests</dd></div>
-                <div><dt>Karma</dt><dd>Runs unit tests in a browser</dd></div>
-                <div><dt>Jest</dt><dd>Unit tests</dd></div>
-                <div><dt>Cypress</dt><dd>End-to-end tests</dd></div>
-              </dl>
-            </article>
-            <article id="skill-also" class="skill-article reveal" data-index="5" aria-labelledby="skill-also-title">
-              <p class="skill-watermark" aria-hidden="true">06</p>
-              <div class="skill-copy">
-                <p class="skill-idx">06 / 06</p>
-                <h3 id="skill-also-title">Also in production</h3>
-                <p class="skill-lead">I have also built with React, and done server-side work in Laravel, CodeIgniter, Express, and LoopBack, when the product called for it. The centre of the work is still the Angular front end.</p>
-              </div>
-              <dl class="specs">
-                <div><dt>React</dt><dd>The interface, when the product is in React</dd></div>
-                <div><dt>Laravel</dt><dd>Server-side PHP, when the product uses it</dd></div>
-                <div><dt>CodeIgniter</dt><dd>Server-side PHP, when the product uses it</dd></div>
-                <div><dt>Express.js</dt><dd>Server-side JavaScript, when the product uses it</dd></div>
-                <div><dt>LoopBack</dt><dd>APIs, when the product uses them</dd></div>
-              </dl>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="journey" aria-labelledby="journey-title">
-      <div class="journey-sticky">
-        <div class="journey-head">
-          <h2 id="journey-title"><span>02</span> Journey</h2>
-          <p class="section-lede">Five chapters, from my first role to the work I do now. The dates overlap on purpose. Appcarry began as Estater was ending, ran alongside Prospecta, and continued into the Upwork years.</p>
-        </div>
-        <div class="register" data-register style="--span: 116" aria-describedby="calendar-help">
-          <p id="calendar-help" class="visually-hidden">The scale runs from February 2017 to now. Move along the bars to see which roles overlapped in a given month.</p>
-          <div class="scale" aria-hidden="true">
-            <span style="--at: 0">2017</span>
-            <span class="scale-minor" style="--at: 11">2018</span>
-            <span class="scale-minor" style="--at: 35">2020</span>
-            <span style="--at: 59">2022</span>
-            <span class="scale-minor" style="--at: 83">2024</span>
-            <span class="scale-year-now" style="--at: 107">2026</span>
-            <span class="scale-now" style="--at: 116">Now</span>
-          </div>
-          <div class="lanes-wrap" data-track>
-            <div class="scrub" data-scrub hidden>
-              <span class="scrub-label" data-scrub-label></span>
-            </div>
-            <div class="lanes">
-              <a class="lane" href="#chapter-irexx" data-index="0" data-start="0" data-end="11" style="--s: 0; --e: 11" aria-current="true">
-                <span class="lane-name"><span>Irexx</span><small>First role</small></span>
-                <span class="lane-track" aria-hidden="true"><span class="lane-bar"></span></span>
-                <span class="lane-dates">2017–18</span>
-              </a>
-              <a class="lane" href="#chapter-estater" data-index="1" data-start="12" data-end="39" style="--s: 12; --e: 39">
-                <span class="lane-name"><span>Estater</span><small>Property tools</small></span>
-                <span class="lane-track" aria-hidden="true"><span class="lane-bar"></span></span>
-                <span class="lane-dates">2018–20</span>
-              </a>
-              <a class="lane" href="#chapter-prospecta" data-index="2" data-start="44" data-end="67" style="--s: 44; --e: 67">
-                <span class="lane-name"><span>Prospecta</span><small>Data governance</small></span>
-                <span class="lane-track" aria-hidden="true"><span class="lane-bar"></span></span>
-                <span class="lane-dates">2020–22</span>
-              </a>
-              <a class="lane" href="#chapter-appcarry" data-index="3" data-start="39" data-end="92" style="--s: 39; --e: 92">
-                <span class="lane-name"><span>Appcarry</span><small>Part-time dashboards</small></span>
-                <span class="lane-track" aria-hidden="true"><span class="lane-bar"></span></span>
-                <span class="lane-dates">2020–24</span>
-              </a>
-              <a class="lane" href="#chapter-upwork" data-index="4" data-start="67" data-end="116" style="--s: 67; --e: 116">
-                <span class="lane-name"><span>Upwork</span><small>Independent, now</small></span>
-                <span class="lane-track" aria-hidden="true"><span class="lane-bar"></span></span>
-                <span class="lane-dates">2022–now</span>
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="chapter-window" data-chapter-window>
-          <div class="chapter-track" data-chapter-track>
-            <article id="chapter-irexx" class="chapter reveal is-active" data-index="0" aria-labelledby="chapter-irexx-title">
-              <p class="chapter-kicker">Feb 2017 – Jan 2018</p>
-              <h3 id="chapter-irexx-title">Irexx Technologies</h3>
-              <p class="chapter-role">Front-end web developer · Full-time · Based in India</p>
-              <p class="chapter-lead">I built front-end features for a WebRTC app that handles video calls and data transfer.</p>
-              <p class="chapter-meaning">This is where the work started: real-time features that run in the browser. The next role moved to tools that help someone else make a decision.</p>
-            </article>
-            <article id="chapter-estater" class="chapter reveal" data-index="1" aria-labelledby="chapter-estater-title">
-              <p class="chapter-kicker">Feb 2018 – May 2020</p>
-              <h3 id="chapter-estater-title">Estater</h3>
-              <p class="chapter-role">Senior front-end developer · Full-time · Based in India</p>
-              <p class="chapter-lead">I built property-analysis tools used in Kuwait and Bahrain.</p>
-              <p>Customers used them for catchment analysis of the surrounding area, for price trends, and for comparing properties. Survey results were still in documents and spreadsheets. I digitised those workflows, including CSV uploads from the old spreadsheet files, so the field data went into the product.</p>
-              <p class="chapter-meaning">Here the work turned to tools that help someone else make a decision. The next role took that same kind of interface into much larger enterprise data.</p>
-            </article>
-            <article id="chapter-prospecta" class="chapter reveal" data-index="2" aria-labelledby="chapter-prospecta-title">
-              <p class="chapter-kicker">Oct 2020 – Sep 2022</p>
-              <h3 id="chapter-prospecta-title">Prospecta Software</h3>
-              <p class="chapter-role">Senior front-end developer · Full-time · Based in India</p>
-              <p class="chapter-lead">I built data-governance screens on a platform that received its data from SAP.</p>
-              <p>The products covered bringing data in, checking its quality, and governing it, and they took in large datasets. I improved the screens so they stayed responsive, and so they followed the way the people using them actually move through a complete view of the data.</p>
-              <p class="chapter-meaning">The scope widened here, to enterprise scale and to interfaces for people who spend the day in the data. Through this whole role, the Appcarry work continued part-time.</p>
-            </article>
-            <article id="chapter-appcarry" class="chapter reveal" data-index="3" aria-labelledby="chapter-appcarry-title">
-              <p class="chapter-kicker">May 2020 – Oct 2024</p>
-              <h3 id="chapter-appcarry-title">Appcarry</h3>
-              <p class="chapter-role">Front-end engineer · Part-time · Based in India</p>
-              <p class="chapter-lead">I built ad-tracking dashboards, upgraded the app from Angular 12 to 17, and added recommendations and text completion to the interface.</p>
-              <p>The dashboards reported impressions, events, conversions, and installs. People could filter the reports, and the dynamic forms changed with the data. I split the application into modules so the parts stayed maintainable, and I kept tests and performance work in place so new features had a stable base. This was part-time from May 2020 to October 2024. Until 2022 it ran beside full-time employment. After that it ran beside the Upwork contracts.</p>
-              <p class="chapter-meaning">This long run of dashboard work begins as Estater ends, continues through Prospecta, and overlaps my first independent years. I still build this kind of screen.</p>
-            </article>
-            <article id="chapter-upwork" class="chapter reveal" data-index="4" aria-labelledby="chapter-upwork-title">
-              <p class="chapter-kicker">Sep 2022 – present</p>
-              <h3 id="chapter-upwork-title">Upwork</h3>
-              <p class="chapter-role">Senior front-end engineer · Freelance · Independent</p>
-              <p class="chapter-lead">I now take long-running Angular contracts directly, as an individual.</p>
-              <p>I bid as myself, not through a firm. The contracts are front-end work on Angular products: floor plans you can interact with, analytics that change with a person’s role, and interfaces I take from a design through to the working product. On one of them I cut dashboard load time by about 40% with lazy loading and tighter data fetching. I prefer clients in the United States and Canada.</p>
-              <p class="chapter-meaning">This is the current chapter. The employed years are behind me, and the work is freelance, on contract.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="craft" aria-labelledby="craft-title">
-      <p class="section-kicker"><span>03</span> Craft</p>
-      <h2 id="craft-title">What I do best, and what I love.</h2>
-      <p class="section-lede">The list above is the range. Below is the work I most want to be hired for, and the work I want to keep doing.</p>
-      <div class="best">
-        <article class="reveal lift">
-          <p class="num">01</p>
-          <div>
-            <h3>From a picture of the product to the product.</h3>
-            <p>Whether the design is a Figma file, a Photoshop file, a screenshot, or something looser, I build the Angular application. That means the components, the states, and the real data, until it behaves like the thing that was drawn.</p>
-          </div>
-        </article>
-        <article class="reveal lift">
-          <p class="num">02</p>
-          <div>
-            <h3>Screens for people who work in the data.</h3>
-            <p>Dashboards that depend on a person’s role, with charts, filters, dynamic forms, and floor plans. This is the governance suite at Prospecta and the tracking reports at Appcarry. The datasets are large, and the screens stay readable.</p>
-          </div>
-        </article>
-        <article class="reveal lift">
-          <p class="num">03</p>
-          <div>
-            <h3>Faster screens, with tests.</h3>
-            <p>I load only what the screen needs, and I fetch only the data it needs. Jasmine, Karma, Jest, and Cypress check the work before the next change.</p>
-          </div>
-        </article>
-      </div>
-      <div class="loves">
-        <h3 class="loves-heading">What I love</h3>
-        <article class="reveal">
-          <h3>Drawing on a plan</h3>
-          <p>A floor plan is only a picture until you can add a zone, edit it, and style it. Changing the plan directly is the work I like most.</p>
-        </article>
-        <article class="reveal">
-          <h3>AI as part of the interface</h3>
-          <p>I like building chat, text completion, and recommendations into a product. The model may be reached through an OpenAI-style API, or it may run locally through Ollama when the product should stay close to the user. The interface still has to be finished properly.</p>
-        </article>
-        <article class="reveal">
-          <h3>Finishing the interface</h3>
-          <p>I care about the order of keyboard focus, the spacing, what the screen shows when it is empty or when something fails, and motion that shows what changed.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" aria-labelledby="contact-title">
-      <p class="section-kicker"><span>04</span> Contact</p>
-      <h2 id="contact-title">If this is the work you need, write to me.</h2>
-      <div class="contact-grid">
-        <div class="contact-primary" data-email-group>
-          <a class="email" href="mailto:shahenshah.malik@hotmail.com" data-email="shahenshah.malik@hotmail.com">shahenshah.malik@hotmail.com</a>
-          <div class="contact-actions">
-            <button class="copy" type="button" data-copy="shahenshah.malik@hotmail.com">Copy address</button>
-            <a class="btn" href="public/Shahnshah-Resume-2026.pdf" download>Download resume</a>
-          </div>
-          <p class="email-note" data-email-status role="status" aria-live="polite"></p>
-        </div>
-        <ul class="contact-links">
-          <li><a href="https://github.com/shahnshahmalik" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.linkedin.com/in/shahnshahmalik/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
-          <li><a href="https://www.upwork.com/freelancers/~012dfed8a66d5a977a" target="_blank" rel="noopener noreferrer">Upwork<span class="visually-hidden"> (opens in a new tab)</span></a></li>
-          <li><a href="public/Shahnshah-Resume-2026.pdf" download>Resume</a></li>
-        </ul>
-      </div>
-      <p class="watermark" aria-hidden="true">Shahnshah</p>
-      <footer class="colophon">
-        <p>New Delhi, India</p>
-        <p>BCA, Jamia Hamdard University, 2012</p>
-        <p>© 2026 Shahnshah</p>
-      </footer>
+    <section class="band yellow" id="contact">
+      <h2>Have a dashboard or an editor to build?</h2>
+      <p class="mail"><a href="mailto:shahenshah.malik@hotmail.com">shahenshah.malik@hotmail.com</a></p>
+      <p class="actions">
+        <button class="btn" type="button" id="copy">Copy address</button>
+        <a class="btn line" href="https://www.upwork.com/freelancers/~012dfed8a66d5a977a">Upwork</a>
+        <a class="btn line" href="https://www.linkedin.com/in/shahnshahmalik/">LinkedIn</a>
+        <a class="btn line" href="https://github.com/shahnshahmalik">GitHub</a>
+      </p>
     </section>
   </main>
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js" defer></script>
-  <script src="index.js" defer></script>
+  <footer class="band yellow">
+    <p>New Delhi, India</p>
+    <p>BCA, Jamia Hamdard University, 2012</p>
+    <p>© 2026 Shahnshah</p>
+  </footer>
+
+  <script src="oled-font.js"></script>
+  <script src="index.js"></script>
 </body>
 </html>
