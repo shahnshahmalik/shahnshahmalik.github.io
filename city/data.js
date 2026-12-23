@@ -6,14 +6,14 @@
 // "action" replaces the link's usual "Open <site>" wording.
 export const BUILDINGS = [
   {
-    id: 'occupancy', name: 'Occupancy analytics', where: 'Client under NDA, Canada', role: 'Senior front-end engineer, freelance',
+    id: 'upwork', name: 'Upwork', where: 'Client in Canada, under NDA', role: 'Senior front-end engineer, freelance',
     dates: 'Sep 2022 to now', months: 52, style: 'fins', at: [0, -66], az: 0.42,
-    about: 'A product that shows large companies how their office space is used. I’ve worked on it from the front end since 2022.',
+    about: 'Long-term work for a client on Upwork. Their product shows large companies how their offices are used, and I’ve worked on its front end since 2022.',
     floors: [
       { id: 'floor-plans', name: 'Floor-plan editor', brief: 'Customers needed to work on plans of their own offices, in the browser.', built: 'You upload a plan, then draw, edit and style zones directly on it.', tools: ['Angular', 'TypeScript', 'FabricJS'], art: 'zones' },
-      { id: 'roles', name: 'Role-based dashboard', brief: 'Different types of customer use the same product, and must not see each other’s data.', built: 'An occupancy dashboard where each customer type sees only its own data.', tools: ['Angular', 'GoodData', 'TypeScript'], art: 'dashboard' },
+      { id: 'roles', name: 'Role-based dashboard', brief: 'Different types of customer use the same product, and must not see each other’s data.', built: 'A dashboard where each customer type sees only its own data.', tools: ['Angular', 'GoodData', 'TypeScript'], art: 'dashboard' },
       { id: 'load-time', name: 'Faster loading', brief: 'The dashboards took too long to open.', built: 'Lazy loading, and tighter data fetching, so a screen asks only for what it shows.', result: 'Dashboard load time went down by about 40%.', stat: '~40%', statNote: 'less time to load', tools: ['Angular', 'RxJS', 'Lazy loading'], art: 'loading' },
-      { id: 'live', name: 'Live occupancy', brief: 'Occupancy changes all day, so a page that waits for a refresh is out of date.', built: 'Occupancy that updates on screen while you watch, on RxJS streams.', tools: ['RxJS', 'Angular', 'TypeScript'], art: 'live' },
+      { id: 'live', name: 'Live updates', brief: 'How full an office is changes all day, so a page that waits for a refresh is out of date.', built: 'Numbers that update on screen while you watch, on RxJS streams.', tools: ['RxJS', 'Angular', 'TypeScript'], art: 'live' },
     ],
   },
   {
