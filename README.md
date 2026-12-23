@@ -4,7 +4,7 @@ One-page portfolio. Static HTML, CSS, and JavaScript — GitHub Pages serves thi
 
 The homepage is a 3D city built with three.js. Each building is a company, each floor is a project, and a floor opens into a 3D floor plan whose rooms hold the case study. The same content is in the page as plain text, under "Text version".
 
-To change what the city says, edit [city/data.js](city/data.js). It holds the buildings, floors, text, links and screenshots.
+To change what the city says, edit [city/data.js](city/data.js). It holds the buildings, floors, text, links and screenshots. Then raise the `?v=` number on `app.js` in `index.html` and on `data.js` in `city/app.js`, because shahnshah.dev lets browsers keep scripts for 7 days.
 
 Display name on the site is Shahnshah. Location on the site is New Delhi, India.
 

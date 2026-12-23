@@ -1,5 +1,5 @@
 import * as T from './vendor/three.module.min.js';
-import { BUILDINGS, ROOMS, siteName } from './data.js';
+import { BUILDINGS, ROOMS, siteName } from './data.js?v=2';
 import { SKY, clamp, ease, mix } from './kit.js';
 import { Building, night, streets } from './city.js';
 import { Plan } from './plan.js';
