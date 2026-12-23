@@ -21,7 +21,7 @@
   let els = copy(START), selected = null, history = [], drag = null, editing = null;
 
   // Drawing
-  const YELLOW = [255, 217, 40], BLUE = [142, 226, 255], PICK = [255, 92, 138];
+  const ORANGE = [255, 138, 36], WHITE = [241, 244, 246], PICK = [255, 138, 36];
   const buf = new Uint8Array(W * H);
   const dot = (x, y, v = 1) => { if (x >= 0 && y >= 0 && x < W && y < H) buf[y * W + x] = v; };
   const box = (x, y, w, h, fill, v) => {
@@ -79,7 +79,7 @@
     }
     const img = ctx.createImageData(W, H);
     buf.forEach((v, i) => {
-      const c = v === 2 ? PICK : v ? (i < W * 16 ? YELLOW : BLUE) : [0, 0, 0];
+      const c = v === 2 ? PICK : v ? (i < W * 16 ? ORANGE : WHITE) : [0, 0, 0];
       img.data.set([...c, 255], i * 4);
     });
     ctx.putImageData(img, 0, 0);
