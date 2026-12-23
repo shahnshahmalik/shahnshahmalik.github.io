@@ -2,7 +2,9 @@
 
 One-page portfolio. Static HTML, CSS, and JavaScript — GitHub Pages serves this repository from the site root. No build step.
 
-This version is a scroll-led story: the practice first, then the journey from Irexx to Upwork, then what the work is for. Smooth scrolling and pinned sequences run on a fine pointer, a wide viewport, and when the visitor has not asked for reduced motion. Smaller screens and reduced-motion preferences get the same content in a direct editorial layout.
+The homepage is a 3D city built with three.js. Each building is a company, each floor is a project, and a floor opens into a 3D floor plan whose rooms hold the case study. The same content is in the page as plain text, under "Text version".
+
+To change what the city says, edit [city/data.js](city/data.js). It holds the buildings, floors, text, links and screenshots.
 
 Display name on the site is Shahnshah. Location on the site is New Delhi, India.
 
@@ -24,4 +26,4 @@ Resume file: [public/Shahnshah-Resume-2026.pdf](public/Shahnshah-Resume-2026.pdf
 
 On a user GitHub Pages site, the default branch root is the site. There is no install and no build. `.nojekyll` keeps Pages from running Jekyll on these files.
 
-Scroll libraries (GSAP ScrollTrigger and Lenis) load from a CDN in the browser. The page stays readable if they do not load.
+three.js is in `city/vendor`, so the page does not need a CDN for it. The font loads from Google Fonts.

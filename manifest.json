@@ -2,10 +2,10 @@
   "name": "Shahnshah — Front-end engineer",
   "short_name": "Shahnshah",
   "start_url": "./",
-  "background_color": "#0c0f0d",
+  "background_color": "#1c1e20",
   "display": "standalone",
   "scope": "./",
-  "theme_color": "#0c0f0d",
+  "theme_color": "#1c1e20",
   "icons": [
     {
       "src": "favicon.svg",
