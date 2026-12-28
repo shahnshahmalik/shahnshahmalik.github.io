@@ -32,6 +32,8 @@ export const BUILDINGS = [
     site: 'https://www.prospecta.com/', shot: 'city/shots/prospecta.webp', nda: true, dates: 'Oct 2020 to Sep 2022', months: 24, style: 'bands', at: [66, -66], az: -0.42,
     about: 'Enterprise data governance, fed by SAP: bringing data in, checking its quality, and showing all of it in one view.',
     floors: [
+      { id: 'mapping', name: 'Visual data mapping', brief: 'People needed to match the columns of a dataset they uploaded to data connected to SAP.', built: 'Two tables side by side. You drag a line from a column on the left to its match on the right.', result: 'Large files stay smooth to work with: a web worker does the parsing, and only the rows on screen are drawn.', stat: '10,000+', statNote: 'rows, still smooth', tools: ['Angular', 'Web workers', 'Virtual scroll'], art: 'table' },
+      { id: 'ui-library', name: 'UI component library', brief: 'Several products needed to look like one brand.', built: 'A shared set of components in Storybook, with the brand’s colours and themes built in.', tools: ['Angular', 'Storybook', 'Theming'], art: 'form' },
       { id: 'data-suite', name: 'Data management suite', brief: 'Several products, all taking in large datasets from SAP.', built: 'Better screens across the suite, for data integration and quality management.', tools: ['Angular', 'TypeScript', 'SAP data'], art: 'table' },
       { id: 'data-view', name: '360-degree data view', brief: 'Operators spend the day moving through a complete view of the data.', built: 'Screens that stay responsive, and follow the way operators actually work.', tools: ['Angular', 'RxJS', 'TypeScript'], art: 'dashboard' },
     ],
@@ -58,8 +60,9 @@ export const BUILDINGS = [
   {
     id: 'workshop', name: 'Personal projects', where: 'My own time', role: 'Side projects, not client work',
     dates: '2026', months: 5, style: 'workshop', at: [0, 0], az: 0.35,
-    about: 'Something I build for myself. You can play it in your browser.',
+    about: 'Things I build for myself. Play one in your browser, or run the other at home.',
     floors: [
+      { id: 'labcanvas', name: 'LabCanvas', brief: 'Home servers need a dashboard, and changing one usually means editing config files.', built: 'A dashboard you change by chatting with AI. Widgets run in a sandbox, and reach only the sites and secrets you approve.', tools: ['Python', 'FastAPI', 'SQLite', 'Preact', 'Docker'], site: 'https://github.com/shahnshahmalik/labcanvas', action: 'See the code', shot: 'city/shots/labcanvas.webp' },
       { id: 'craftworld', name: 'AI Craftworld', brief: 'A block-building world for kids, where a robot can help with the building.', built: 'A 3D game that runs in the browser. You dig, build and explore, or ask Builder the robot to build for you.', tools: ['Three.js', 'JavaScript', 'WebGL'], site: 'https://game.shahnshah.dev/craftworld-demo/', action: 'Play the demo', shot: 'city/shots/craftworld.webp' },
     ],
   },
